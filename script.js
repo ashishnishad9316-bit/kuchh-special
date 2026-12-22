@@ -1,0 +1,1 @@
+const openBtn=document.getElementById("openBtn");const letter=document.getElementById("letter");openBtn.addEventListener("click",()=>{letter.hidden=!letter.hidden;openBtn.textContent=letter.hidden?"मेरी बात सुनोगी? 💌":"चिट्ठी बंद करें 💗";});
